@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><!--Created with JFLAP 7.1.--><structure>
+	<type>grammar</type>
+	<production>
+		<left>S</left>
+		<right>TaT</right>
+	</production>
+	<production>
+		<left>T</left>
+		<right>aTaTbT</right>
+	</production>
+	<production>
+		<left>T</left>
+		<right>aTbTaT</right>
+	</production>
+	<production>
+		<left>T</left>
+		<right>bTaTaT</right>
+	</production>
+	<production>
+		<left>T</left>
+		<right/>
+	</production>
+</structure>
